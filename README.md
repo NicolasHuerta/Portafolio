@@ -1,10 +1,22 @@
-# Portafolio
-Este proyecto es mi portafolio web personal, creado para mostrar quién soy, mi formación como Técnico en Programación y los conocimientos que fui adquiriendo durante mi aprendizaje.
+# Portafolio Web - Nicolás Huerta
 
-En esta página comparto una breve presentación sobre mí, mis habilidades, mi educación y algunos de los proyectos que desarrollé, como un sistema de kiosco y sistemas de gestión de usuarios y empresarial.
+## Sobre mí
 
-También incluye enlaces a mi CV, LinkedIn y GitHub para que cualquier persona pueda conocer más sobre mi perfil y mis trabajos.
+¡Hola! Soy **Nicolás Huerta**, estudiante de Técnico en Programación.
 
-Para realizarlo, primero diseñé la interfaz en Figma y luego desarrollé la página utilizando HTML, CSS y JavaScript.
+Este es mi portafolio web personal, creado para mostrar quién soy, mi formación y los conocimientos que fui adquiriendo durante mi aprendizaje.
 
-El objetivo principal es mostrar mi crecimiento como programador, compartir mis proyectos y dar a conocer mis habilidades de una manera sencilla, organizada y visual.
+En él comparto información sobre mí, mis habilidades, mi educación y algunos proyectos que desarrollé, como un sistema de kiosco y sistemas de gestión de usuarios y empresarial.
+
+También incluye enlaces a mi CV, LinkedIn y GitHub para que puedan conocer más sobre mi perfil y mis trabajos.
+
+## Tecnologías utilizadas
+
+- HTML
+- CSS
+- JavaScript
+- Figma (diseño de la interfaz)
+
+## Objetivo del proyecto
+
+El objetivo de este proyecto es presentar mi perfil como futuro programador, mostrar mis trabajos y compartir mi crecimiento y aprendizaje en el mundo del desarrollo web.
